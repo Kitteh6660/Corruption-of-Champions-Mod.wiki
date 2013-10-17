@@ -1,0 +1,1 @@
+Welcome to the Corruption-of-Champions wiki!
