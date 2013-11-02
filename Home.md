@@ -17,7 +17,7 @@ Images are integrated into the game through the ImageManager class. How is works
 Including a new image into a scene is as easy as calling 
 `outputText(images.showImage("(image key)", "(left|right alignment)"), false);`
 
-_(image key)_ is the filename of an image in the img/ folder. The files types supported and JPG and PNG.  
+_(image key)_ is the filename (without the extension!) of an image in the img/ folder. The files types supported and JPG and PNG.  
 _(alignment)_ can be "left" or "right" and will determine if the image appears on the left hand side or right hand side of the textbox. Very handy for multiple image scenes.
 
 Images are automatically scaled to fit into the text box, with the maximum height or width being 400px. If the image is larger than this, ImageManager will proportionally scale the image down so the largest dimension will be equal to 400px.
