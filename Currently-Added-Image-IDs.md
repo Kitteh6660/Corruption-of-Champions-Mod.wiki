@@ -14,24 +14,24 @@ Where the form is just monster-(name), that is the picture used when engaging in
 Short descriptions are included where the name isn't descriptive enough to give context.
 
 #Amily
-* amily-forest-fuckpreg
+* amily-forest-fuckpreg  
 Sex with Amily while she is highly pregnant.
-* amily-forest-kissingfuck
+* amily-forest-kissingfuck  
 First meeting Amily, choosing to kiss her before sex.
-* amily-forest-plainfuck
+* amily-forest-plainfuck  
 Usual sex after meeting Amily.
-* amily-forest-reverse-cowgirl
+* amily-forest-reverse-cowgirl  
 Sexing Amily while she binds your hands with her tail.
-* amily-forest-takecharge
+* amily-forest-takecharge  
 Sex with Amily where you choose to take charge.
 
 #Anemone
 * anemone-bj
 * anemone-doggy
-* anemone-egg
+* anemone-egg  
 Impregnating Anemone with an egg.  
 * anemone-female-fuck
-* anemone-getanal
+* anemone-getanal  
 * anemone-kid-female-sex
 * anemone-kid-male-bj
 * anemone-kid-male-vagfuck
@@ -50,7 +50,7 @@ For v0.1.1 release. imp-win-male-fuck for later releases.
 * implord-loss-female
 * implord-loss-male
 * implord-win-female-breastfeed  
-Making the impload breast feed from you.
+Making the implord breast feed from you.
 * implord-win-female-fuck
 * implord-win-male-bj
 * implord-win-male-fuck  
