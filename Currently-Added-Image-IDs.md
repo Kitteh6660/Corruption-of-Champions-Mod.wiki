@@ -13,7 +13,7 @@ Where the form is just monster-(name), that is the picture used when engaging in
 
 Short descriptions are included where the name isn't descriptive enough to give context.
 
-#Amily
+###Amily
 * amily-forest-fuckpreg  
 Sex with Amily while she is highly pregnant.
 * amily-forest-kissingfuck  
@@ -25,7 +25,7 @@ Sexing Amily while she binds your hands with her tail.
 * amily-forest-takecharge  
 Sex with Amily where you choose to take charge.
 
-#Anemone
+###Anemone
 * anemone-bj
 * anemone-doggy
 * anemone-egg  
@@ -37,7 +37,7 @@ Impregnating Anemone with an egg.
 * anemone-kid-male-vagfuck
 * anemone-male-fuck
 
-#Imp  
+###Imp  
 * imp-egg
 * imp-female-win-fuck  
 For v0.1.1 release. imp-win-female-fuck for later releases.
@@ -55,7 +55,7 @@ Making the implord breast feed from you.
 * implord-win-male-bj
 * implord-win-male-fuck  
 
-#Monster Fights
+###Monster Fights
 * monster-Akbal
 * monster-Amily
 * monster-anemone
@@ -126,7 +126,7 @@ Making the implord breast feed from you.
 * monster-worms
 * monster-Zetaz  
 
-#Urta
+###Urta
 * urta-bar  
 The image that shows whenever you approach select Urta at the bar.
 * urta-bar-bj  
