@@ -12,18 +12,24 @@ The list of all the flags currently in the game are listed [[here.|List-of-Flags
 
 ## FAQ
 ### How do images work?
-Images are integrated into the game through the ImageManager class. How is works in the game is a call to the image.showImage() method. 
+1. To use images in the game, you must have downloaded the SWF file.
+2. Create a img folder in the same folder where the swf file is.
+3. Name your files according to the [[Currently Added Image IDs page.|Currently-Added-Image-IDs]]
+4. Enjoy images in your game!
+
+### How do images work, technically?
+Images are integrated into the game through the ImageManager class. How it works in the game is a call to the images.showImage() method. 
 
 Including a new image into a scene is as easy as calling 
-`outputText(images.showImage("(image key)", "(left|right alignment)"), false);`
+`outputText(images.showImage("[image key]", "[left|right alignment]"), false);`
 
-_(image key)_ is the filename (without the extension!) of an image in the img/ folder. The files types supported and JPG and PNG.  
+_(image key)_ is the filename (without the extension!) of an image in the img/ folder. The files types supported and jpg and gif and png. If you have multiple images of the same name, the png is chosen above the gif, and the gif above the jpg. 
 _(alignment)_ can be "left" or "right" and will determine if the image appears on the left hand side or right hand side of the textbox. Very handy for multiple image scenes.
 
 Images are automatically scaled to fit into the text box, with the maximum height or width being 400px. If the image is larger than this, ImageManager will proportionally scale the image down so the largest dimension will be equal to 400px.
 
-The XMLImageFileBuilder program is used to build the XML file of images that is used to load the images locations into the game. XMLImageFileBuilder scans the img/ folder and creates the images.xml file using the filename as the key. If is therefore essential that the image filenames are the same as the key used in the (image key) above.
-The source for the XMLImageFileBuilder program can be found in the difProc folder.
+The AvailableImagesDict program is used to build the XML file of images that is used to load the images locations into the game. AvailableImagesDict scans the code, looking for mentions of the `outputText` code. It then creates the images.xml with the _(image key)_ as the ID. If is therefore essential that the image filenames are the same as the key used in the _(image key)_ above.
+The source for the AvailableImagesDict program can be found in the devTools folder. **This tool is only necessary to run if you've added new images into the game using the above `outputText etc` code!**
 
 ### Why do images work like this?
 Two reasons:  
