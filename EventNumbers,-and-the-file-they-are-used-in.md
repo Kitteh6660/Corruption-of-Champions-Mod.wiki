@@ -86,3 +86,5 @@ Here is a current list of a large chunk of the single-function (e.g. appropriate
 > xmas_bitch.as = ['2002']
 > xmas_gats_not_an_angel.as = ['2012']
 ```
+
+Ideally, all these eventNumbers should be phased out, which is currently a work-in-progress.
