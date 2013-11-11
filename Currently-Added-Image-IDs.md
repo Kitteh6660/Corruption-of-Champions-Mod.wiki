@@ -13,6 +13,35 @@ Where the form is just monster-(name), that is the picture used when engaging in
 
 Short descriptions are included where the name isn't descriptive enough to give context.
 
+###Akbal
+* akbal-deepwoods-naga-sumbitanal
+* akbal-deepwoods-taur-sumbitanal
+* akbal-deepwoods-sumbitanal
+* akbal-deepwoods-naga-forcedfemaleoral
+* akbal-deepwoods-taur-forcedfemaleoral
+* akbal-deepwoods-forcedfemaleoral
+* akbal-deepwoods-male-naga-rapeakbal
+* akbal-deepwoods-female-naga-rapeakbal
+* akbal-deepwoods-male-taur-rapeakbal
+* akbal-deepwoods-female-taur-rapeakbal
+* akbal-deepwoods-male-rapeakbal
+* akbal-deepwoods-female-rapeakbal
+* akbal-deepwoods-female-bindakbal
+* akbal-deepwoods-female-taur-bindakbal
+* akbal-deepwoods-losslust-analed
+* akbal-deepwoods-losslust-taur-analed
+* akbal-deepwoods-male-jojosex
+* akbal-deepwoods-bigbuttanaled
+* akbal-deepwoods-male-buttfuck
+* akbal-deepwoods-male-buttfuck2
+* akbal-deepwoods-male-akbalonback
+* akbal-deepwoods-male-akbalonback2
+* akbal-deepwoods-male-highstrength
+* akbal-deepwoods-female-highstrength
+* akbal-deepwoods-male-highspeed
+* akbal-deepwoods-female-highspeed
+* akbal-deepwoods-male-hightoughness
+
 ###Amily
 * amily-forest-fuckpreg  
 Sex with Amily while she is highly pregnant.
@@ -37,6 +66,58 @@ Impregnating Anemone with an egg.
 * anemone-kid-male-vagfuck
 * anemone-male-fuck
 
+###Ants
+* ants-desert-male-firstencounter
+* ants-desert-female-firstencounter
+
+###Arian
+* arianfemale-home-giveArianAnal
+* arianmale-home-giveArianAnal
+* arianfemale-home-getbj
+* arianmale-home-getbj
+* arianfemale-home-penetrate
+* arianfemale-home-getArianAnal
+* arianmale-home-getArianAnal
+* arianfemale-home-suckariandick
+* arianmale-home-suckariandick
+* arianfemale-home-getpenetrated
+* arianmale-home-getpenetrated
+* arianfemale-home-doublepenetrate
+* arianfemale-home-docking
+* arianmale-home-docking
+* arianfemale-home-mutualmasturbation
+* arianmale-home-mutualmasturbation
+* arianfemale-camp-dreamingArian
+* arianmale-camp-dreamingArian
+
+###Brooke
+* brooke-gym-male-penetratebrooke
+* brooke-gym-male-analbrooke
+* brooke-gym-female-tribadism
+* brooke-gym-goDown
+* brooke-gym-male-getLaid
+* brooke-gym-female-getLaid
+* brooke-gym-male-doubledicked
+* brooke-gym-male-specialscene
+* brooke-gym-female-specialscene
+* brooke-gym-heckelbrooke3some
+* brooke-gym-heckelbrookedominance
+
+###Goblin
+* goblin-loss-female-bimbodildo
+* goblin-loss-male-raped
+* goblin-loss-female-raped
+* goblin-win-male-buttsex
+* goblin-win-female-taur-rapedfem
+* goblin-win-female-naga-rapedfem
+* goblin-win-female-rapedfem
+* goblin-win-male-corruptedfuck
+* goblin-win-male-corruptedbj
+* goblin-win-male-getridden
+* goblin-win-male-goblincondomed
+* goblin-win-male-goblinboners
+* goblin-win-drider-egged
+
 ###Imp  
 * imp-egg
 * imp-female-win-fuck  
@@ -53,78 +134,88 @@ For v0.1.1 release. imp-win-male-fuck for later releases.
 Making the implord breast feed from you.
 * implord-win-female-fuck
 * implord-win-male-bj
-* implord-win-male-fuck  
+* implord-win-male-fuck
+
+### Kelt
+* kelt-farm-shamefulbj
+* kelt-farm-eagerbj
+* kelt-farm-female-inheat
+* kelt-farm-smallbarn
+* kelt-farm-reluctantbj
+* kelt-farm-naga-subkelt
+* kelt-farm-subkelt
 
 ###Monster Fights
-* monster-Akbal
-* monster-Amily
-* monster-anemone
-* monster-basilisk
-* monster-bee-girl
-* monster-Brigid
-* monster-Ceraph
-* monster-ChameleonGirl
-* monster-CorruptedDrider
-* monster-CumWitch
-* monster-DemonMob
-* monster-Ember
-* monster-farmers
-* monster-FemaleSpider-morph
-* monster-FetishCultist
-* monster-FetishZealot
-* monster-gnoll
-* monster-GnollSpear-thrower
-* monster-goblin
-* monster-GooArmor
-* monster-GooGirl
-* monster-GreenSlime
-* monster-harpy
-* monster-HarpyMob
-* monster-HarpyQueen
-* monster-Hel
-* monster-hellhound
-* monster-Holli
-* monster-HolliSpawn
 * monster-imp
-* monster-ImpLord
-* monster-ImpMob
-* monster-IncubusMechanic
-* monster-InfestedHellhound
-* monster-Isabella
-* monster-Izma
-* monster-Jojo
-* monster-Kelt
-* monster-Kiha
-* monster-kitsune
-* monster-MaleSpider-morph
-* monster-Marble
-* monster-MilkySuccubus
-* monster-Minerva
-* monster-minotaur
-* monster-MinotaurLord
-* monster-MinotaurMob
-* monster-naga
-* monster-OmnibusOverseer
-* monster-PhoenixMob
-* monster-pod
-* monster-SandMother
-* monster-sandtrap
+* monster-sandwidch
 * monster-sandwitch
-* monster-SandWitchMob
-* monster-satyr
-* monster-SecretarialSuccubus
-* monster-shark-girl
-* monster-Sheila
-* monster-Shouldra
-* monster-Sirius
-* monster-Sophie
-* monster-SpiderMorphMob
-* monster-Tamani
-* monster-TamanisDaughters
-* monster-TentacleBeast
-* monster-Vala
+* monster-jojo
+* monster-minotaur
+* monster-beegirl
+* monster-greenslime
+* monster-demonmob
 * monster-worms
-* monster-Zetaz  
+* monster-fetishcultist
+* monster-hellhound
+* monster-secretarialsuccubus
+* monster-incubusmechanic
+* monster-omnibusoverseer
+* monster-tentaclebeast
+* monster-goblin
+* monster-marble
+* monster-tamani
+* monster-sharkgirl
+* monster-fetishzealot
+* monster-infestedhellhound
+* monster-naga
+* monster-akbal
+* monster-ceraph
+* monster-tamanisdaughters
+* monster-harpy
+* monster-sophie
+* monster-impmob
+* monster-pod
+* monster-anemone
+* monster-vala
+* monster-zetaz
+* monster-gnoll
+* monster-amily
+* monster-gnollspearthrower
+* monster-izma
+* monster-isabella
+* monster-femalespidermorph
+* monster-malespidermorph
+* monster-basilisk
+* monster-corrupteddrider
+* monster-minotaurmob
+* monster-kiha
+* monster-shouldra
+* monster-googirl
+* monster-hel
+* monster-spidermorphmob
+* monster-gooarmor
+* monster-harpymob
+* monster-brigid
+* monster-phoenixmob
+* monster-harpyqueen
+* monster-farmers
+* monster-ember
+* monster-chameleongirl
+* monster-sandtrap
+* monster-satyr
+* monster-kitsune
+* monster-sirius
+* monster-minotaurlord
+* monster-milkysuccubus
+* monster-kelt
+* monster-sheila
+* monster-minerva
+* monster-implord
+* monster-sandwitchmob
+* monster-cumwitch
+* monster-sandmother
+* monster-holli
+* monster-hollispawn
 
 ###Urta
 * urta-bar  
