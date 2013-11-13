@@ -12,11 +12,17 @@ Fenoxo's List:
 Gedan:
 * Add control bindings to the options somewhere. Lefties need some lovin'.
 * Alternative to Low Standards mode: List potential requirements that have been failed? Toggle?
+
+   >  (Note by fake-name: Seems more like an additional option, rather then an alternative.)
+
 * Play around with a generic class structure for NPCs. (Longterm :V)
 * Run some codecoverage tools to see if I can find a way to detect dead/isolated code that's never called/unreachable.  
+
    >  (Note by fake-name: Those exist for AS? Do want!)
+
 * Investigate pushing the project to be AS3 based with SWC resources vs FLA based with as3 includes. (tldr, remove dependance on having an installed copy of flash to actually *compile* the game).  
-> (Note by fake-name: Amygdaloidnucleus is in the process of doing exactly this. See his fork: https://github.com/herp-a-derp/Corruption-of-Champions/tree/break-out-ui )
+
+   > (Note by fake-name: Amygdaloidnucleus is in the process of doing exactly this. See his fork: https://github.com/herp-a-derp/Corruption-of-Champions/tree/break-out-ui )
 
 ----
 
