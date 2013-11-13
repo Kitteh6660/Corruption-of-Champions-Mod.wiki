@@ -1,15 +1,15 @@
-Fake-Name/Herp-a-Derp
+###Fake-Name/Herp-a-Derp
 * Refactor out `doEvent.as` entirely
 * Convert PC attributes to a proper, structured mechanism, so saving doesn't have to touch every element.
 
 
-Fenoxo's List:
+###Fenoxo's List:
 * Code Uma, Loppe's mom.
 * Code Izmael.
 * Code Izumi.
 * ????
 
-Gedan:
+###Gedan:
 * Add control bindings to the options somewhere. Lefties need some lovin'.
 * Alternative to Low Standards mode: List potential requirements that have been failed? Toggle?
 
@@ -23,6 +23,14 @@ Gedan:
 * Investigate pushing the project to be AS3 based with SWC resources vs FLA based with as3 includes. (tldr, remove dependance on having an installed copy of flash to actually *compile* the game).  
 
    > (Note by fake-name: Amygdaloidnucleus is in the process of doing exactly this. See his fork: https://github.com/herp-a-derp/Corruption-of-Champions/tree/break-out-ui ). Have you two talked?
+
+###Yoffy/Hoffledop:
+
+* Continue to break out object types into classes to increase encapsulation, for ease of maintainability and extensibility. Currently moving Appearance.
+
+* I'd like to break out the Creature types (body, hair etc) to the enum system. Fake-name and I will talk about this to find a good solution that works for saving. 
+
+* Writing in images. Always more images.
 
 ----
 
