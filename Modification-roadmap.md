@@ -22,7 +22,7 @@ Gedan:
 
 * Investigate pushing the project to be AS3 based with SWC resources vs FLA based with as3 includes. (tldr, remove dependance on having an installed copy of flash to actually *compile* the game).  
 
-   > (Note by fake-name: Amygdaloidnucleus is in the process of doing exactly this. See his fork: https://github.com/herp-a-derp/Corruption-of-Champions/tree/break-out-ui )
+   > (Note by fake-name: Amygdaloidnucleus is in the process of doing exactly this. See his fork: https://github.com/herp-a-derp/Corruption-of-Champions/tree/break-out-ui ). Have you two talked?
 
 ----
 
