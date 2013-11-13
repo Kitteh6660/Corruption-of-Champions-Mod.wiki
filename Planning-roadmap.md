@@ -11,7 +11,8 @@
 
 ###Gedan:
 * Add control bindings to the options somewhere. Lefties need some lovin'. 
->Fenoxo's Note: This would be really good. I've meant to do this for ages!
+
+ >Fenoxo's Note: This would be really good. I've meant to do this for ages!
 * Alternative to Low Standards mode: List potential requirements that have been failed? Toggle?
 
    >  (Note by fake-name: Seems more like an additional option, rather then an alternative.)
