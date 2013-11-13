@@ -4,6 +4,9 @@ Check out the IRC channel on irc.rizon.net, #CoC-dev for fast (maybe) help and f
 
 [Link to web-based chat.](https://qchat.rizon.net/?nick=HelpSeeker&channels=CoC-dev)
 
+## Roadmap for planned changes
+[Modification Roadmap]
+
 ## List of Image IDs
 The list of supported image names are listed [[here.|Currently-Added-Image-IDs]]
 
