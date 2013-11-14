@@ -2,8 +2,6 @@ These are all the images ids currently included in the game. More are added all 
 
 If you want to have images appear in game, you must name the files using these filenames. Hopefully they are self-explanatory but more info about exactly where they appear can be added if necessary.
 
-You can then use the **XMLImageFileBuilder** program to automatically build the required xml file used by CoC to include images (the source for the program can be found in difProc).
-
 Basic structure for NPCs:
 (character)-(location)-(player gender)-(scene/position from players perspective)
 
