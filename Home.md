@@ -14,6 +14,10 @@ The list of supported image names are listed [[here.|Currently-Added-Image-IDs]]
 The list of all the flags currently in the game are listed [[here.|List-of-Flags-and-Descriptions]]
 
 ## FAQ
+### I found a bug. How do I submit a proper bug-report?
+
+See [how to write a great bug-report.](https://github.com/herp-a-derp/Corruption-of-Champions/wiki/How-to-write-a-great-bug-report)
+
 ### How do images work?
 1. To use images in the game, you must have downloaded the SWF file.
 2. Create a img folder in the same folder where the swf file is.
