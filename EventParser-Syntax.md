@@ -15,8 +15,8 @@ Parser Syntax:
 
 ### PC/NPC Aspect access ###
 
-* Querying simple PC stat nouns:
-	[noun]
+* Querying simple PC stat nouns:  
+	`[noun]`
 
 
 
