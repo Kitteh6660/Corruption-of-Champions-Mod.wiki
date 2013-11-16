@@ -78,8 +78,8 @@ Conditional supported syntax and nouns to be written.
 	 Note that `[pc aspect]` is functionally identical to just `[aspect]`, where aspect is treated as any of the above supported `[noun]`s.
 	
 	// NPCs:  
-	 * "rubi"		: rubiLookups,  
-	 * "arian"		: arianLookups,  
+	 * "rubi"  
+	 * "arian"  
 	Rubi/Arian supported aspects:  
 	
 		* "man"  
