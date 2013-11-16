@@ -1,0 +1,51 @@
+The text-parser supports a fairly distinct syntax. This document is intended to reflect the current state of the parser supported language.
+
+Parser Syntax:
+----
+
+* Querying simple PC stat nouns:
+	[noun]
+
+* Conditional statements:
+  * Simple if statement:  
+	`[if (condition) OUTPUT_IF_TRUE]`  
+  * If-Else statement  
+	`[if (condition) OUTPUT_IF_TRUE | OUTPUT_IF_FALSE]`  
+	Note - Implicit else indicated by presence of the `|`
+
+* Object aspect descriptions  
+	`[object aspect]`  
+		* gets the description of aspect "aspect" of object/NPC/PC "object"  
+		* Eventually, I want this to be able to use introspection to access class attributes directly  
+		* Maybe even manipulate them, though I haven't thought that out much at the moment.  
+
+
+> Gender Pronoun Weirdness:  
+> PRONOUNS: The parser uses Elverson/Spivak Pronouns specifically to prevent the injection of implicit gender assumptions in characters written with non-specific genders.  
+> http://en.wikipedia.org/wiki/Spivak_pronoun
+>
+> Cheat Table:
+```
+          | Subject    | Object       | Possessive Adjective | Possessive Pronoun | Reflexive         |
+Agendered | ey laughs  | I hugged em  | eir heart warmed     | that is eirs       | ey loves emself   |
+Masculine | he laughs  | I hugged him | his heart warmed     | that is his        | he loves himself  |
+Feminine  | she laughs | I hugged her | her heart warmed     | that is hers       | she loves herself |
+```
+
+* Therefore, NPC gender access is via the syntax:  
+	`[NPC_NAME ey/em/eir/eirs/emself]`  
+	note that capitalization is automatically determined by the case of aspect.  
+	`[object aspect]`  will return a lower case word, and   
+	`[object Aspect]`  will return an Upper Case word.  
+
+
+Planned, but not implemented yet:
+----
+
+### Event implementation within the parser ###
+
+	`[screen (SCREEN_NAME) | screen text]`  
+	// creates a new screen/page. 
+
+	`[change_screen (SCREEN_NAME)| button_text]`  
+	// Creates a button which jumps to SCREEN_NAME when clicked
