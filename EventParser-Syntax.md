@@ -18,6 +18,50 @@ Parser Syntax:
 * Querying simple PC stat nouns:  
 	`[noun]`
 
+	Currently supported `[noun]`s:  
+	 * "armor"		
+	 * "armorname"
+	 * "weapon"	
+	 * "weaponname
+	 * "name"		
+	 * "pg"		
+	 * "asshole"	
+	 * "butthole"	
+	 * "hair"		
+	 * "face"		
+	 * "legs"		
+	 * "leg"		
+	 * "feet"		
+	 * "foot"		
+	 * "sack"		
+	 * "balls"		
+	 * "sheath"	
+	 * "chest"		
+	 * "fullchest"
+	 * "hips"		
+	 * "butt"		
+	 * "ass"		
+	 * "nipple"	
+	 * "nipples"	
+	 * "tongue"	
+	 * "evade"		
+	 * "misdirecti
+	 * "agility"	
+	 * "master"	
+	 * "master"	
+	 * "he"		
+	 * "him"		
+	 * "his"		
+	 * "pussy"		
+	 * "vagina"	
+	 * "vag"		
+	 * "clit"		
+	 * "cock"		
+	 * "cocks"		
+	 * "eachcock"	
+	 * "onecock"	
+	 * "cockhead"	
+	 * "vagorass"	
 
 
 * Object aspect descriptions  
