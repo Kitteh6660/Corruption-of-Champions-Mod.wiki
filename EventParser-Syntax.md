@@ -70,6 +70,46 @@ Parser Syntax:
 		* Eventually, I want this to be able to use introspection to access class attributes directly  
 		* Maybe even manipulate them, though I haven't thought that out much at the moment.  
 
+	Currently supported `object`s:
+
+	// PC
+	 * "pc"		: singleArgConverters,  
+	 Note that `[pc aspect]` is functionally identical to just `[aspect]`, where aspect is treated as any of the above supported `[noun]`s.
+	
+	// NPCs:  
+	 * "rubi"		: rubiLookups,  
+	 * "arian"		: arianLookups,  
+	Rubi/Arian supported aspects:  
+	
+		* "man"  
+		* "ey"  
+		* "em"  
+		* "eir"  
+		* "eirs"  
+		* "emself"  
+
+	// PC Attributes:  
+	 * "cock"  
+	"cock" supported aspects:  
+
+		 * "all"		  
+		 * "each"		  
+		 * "one"		  
+		 * "largest"  
+		 * "biggest"  
+		 * "smallest"  
+		 * "longest"  
+		 * "shortest"  
+
+	 * "cockhead"  
+	"cockhead" supported aspects:  
+
+		 * "biggest"  
+		 * "largest"  
+		 * "smallest"  
+		 * "longest"  
+		 * "shortest"  
+
 
 > Gender Pronoun Weirdness:  
 > PRONOUNS: The parser uses Elverson/Spivak Pronouns specifically to prevent the injection of implicit gender assumptions in characters written with non-specific genders.  
