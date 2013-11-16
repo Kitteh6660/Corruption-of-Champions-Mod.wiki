@@ -4,6 +4,9 @@ Check out the IRC channel on irc.rizon.net, #CoC-dev for fast (maybe) help and f
 
 [Link to web-based chat.](https://qchat.rizon.net/?nick=HelpSeeker&channels=CoC-dev)
 
+## Parser Syntax:
+[[EventParser-Syntax]]
+
 ## Roadmap for planned changes
 [[Planning Roadmap]]
 
