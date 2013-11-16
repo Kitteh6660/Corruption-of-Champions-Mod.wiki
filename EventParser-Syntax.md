@@ -12,6 +12,7 @@ Parser Syntax:
 	`[if (condition) OUTPUT_IF_TRUE | OUTPUT_IF_FALSE]`  
 	Note - Implicit else indicated by presence of the `|`
 
+Conditional supported syntax and nouns to be written.
 
 ### PC/NPC Aspect access ###
 
