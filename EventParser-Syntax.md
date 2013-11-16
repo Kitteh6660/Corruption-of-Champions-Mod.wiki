@@ -3,8 +3,7 @@ The text-parser supports a fairly distinct syntax. This document is intended to 
 Parser Syntax:
 ----
 
-* Querying simple PC stat nouns:
-	[noun]
+### Control Flow ###
 
 * Conditional statements:
   * Simple if statement:  
@@ -12,6 +11,14 @@ Parser Syntax:
   * If-Else statement  
 	`[if (condition) OUTPUT_IF_TRUE | OUTPUT_IF_FALSE]`  
 	Note - Implicit else indicated by presence of the `|`
+
+
+### PC/NPC Aspect access ###
+
+* Querying simple PC stat nouns:
+	[noun]
+
+
 
 * Object aspect descriptions  
 	`[object aspect]`  
