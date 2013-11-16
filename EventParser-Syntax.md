@@ -89,6 +89,16 @@ Conditional supported syntax and nouns to be written.
 		* "eirs"  
 		* "emself"  
 
+	Arian aspects:  
+
+		* "chest"  
+		* "chestAdj"  
+
+	Rubi aspects:  
+
+		* "cock"  
+		* "breasts"  
+	
 	// PC Attributes:  
 	 * "cock"  
 	"cock" supported aspects:  
