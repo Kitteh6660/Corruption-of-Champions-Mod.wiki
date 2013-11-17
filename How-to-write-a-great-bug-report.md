@@ -1,6 +1,6 @@
 How to submit a great bug report, in three images:
 
-If the issue seems to be specific to a certain save, export a save to a file, and e-mail it to one of the developers.
+If the issue seems to be specific to a certain save, export a save to a file, and e-mail it to one of the developers (you can't attach files to a GitHub bug report for some bizarre reason).
 ![image 1](https://raw.github.com/herp-a-derp/Corruption-of-Champions/master/assets/HowToBugreport1.png)
 
 Saving your game to a file:
