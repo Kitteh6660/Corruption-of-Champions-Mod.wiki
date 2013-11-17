@@ -20,49 +20,49 @@ Conditional supported syntax and nouns to be written.
 	`[noun]`
 
 	Currently supported `[noun]`s:  
-	 * `armor`		
+	 * `armor`
 	 * `armorname`
-	 * `weapon`	
-	 * `weaponname
-	 * `name`		
-	 * `pg`		
-	 * `asshole`	
-	 * `butthole`	
-	 * `hair`		
-	 * `face`		
-	 * `legs`		
-	 * `leg`		
-	 * `feet`		
-	 * `foot`		
-	 * `sack`		
-	 * `balls`		
-	 * `sheath`	
-	 * `chest`		
+	 * `weapon`
+	 * `weaponname`
+	 * `name`
+	 * `pg`	
+	 * `asshole`
+	 * `butthole`
+	 * `hair`
+	 * `face`
+	 * `legs`
+	 * `leg`
+	 * `feet`
+	 * `foot`
+	 * `sack`
+	 * `balls`
+	 * `sheath`
+	 * `chest`
 	 * `fullchest`
-	 * `hips`		
-	 * `butt`		
-	 * `ass`		
-	 * `nipple`	
-	 * `nipples`	
-	 * `tongue`	
-	 * `evade`		
+	 * `hips`
+	 * `butt`
+	 * `ass`
+	 * `nipple`
+	 * `nipples`
+	 * `tongue`
+	 * `evade`
 	 * `misdirecti
-	 * `agility`	
-	 * `master`	
-	 * `master`	
-	 * `he`		
-	 * `him`		
-	 * `his`		
-	 * `pussy`		
-	 * `vagina`	
-	 * `vag`		
-	 * `clit`		
-	 * `cock`		
-	 * `cocks`		
-	 * `eachcock`	
-	 * `onecock`	
-	 * `cockhead`	
-	 * `vagorass`	
+	 * `agility`
+	 * `master`
+	 * `master`
+	 * `he`	
+	 * `him`
+	 * `his`
+	 * `pussy`
+	 * `vagina`
+	 * `vag`
+	 * `clit`
+	 * `cock`
+	 * `cocks`
+	 * `eachcock`
+	 * `onecock`
+	 * `cockhead`
+	 * `vagorass`
 
 
 
