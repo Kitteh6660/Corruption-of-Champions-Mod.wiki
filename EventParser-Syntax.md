@@ -40,12 +40,12 @@ Conditional supported syntax and nouns to be written.
 	 * "chest"		
 	 * "fullchest"
 	 * "hips"		
-	 * "butt"		
-	 * "ass"		
-	 * "nipple"	
-	 * "nipples"	
-	 * "tongue"	
-	 * "evade"		
+* 	 * "butt"		
+* 	 * "ass"		
+* 	 * "nipple"	
+* 	 * "nipples"	
+* 	 * "tongue"	
+* 	 * "evade"		
 	 * "misdirecti
 	 * "agility"	
 	 * "master"	
@@ -65,8 +65,12 @@ Conditional supported syntax and nouns to be written.
 	 * "vagorass"	
 
 
-* Object aspect descriptions  
+
+
+* Object aspect descriptions   
+
 	`[object aspect]`  
+
 		* gets the description of aspect "aspect" of object/NPC/PC "object"  
 		* Eventually, I want this to be able to use introspection to access class attributes directly  
 		* Maybe even manipulate them, though I haven't thought that out much at the moment.  
@@ -74,52 +78,50 @@ Conditional supported syntax and nouns to be written.
 	Currently supported `object`s:
 
 	// PC
-	 * "pc"		: singleArgConverters,  
+	 * `pc`		: singleArgConverters,  
 	 Note that `[pc aspect]` is functionally identical to just `[aspect]`, where aspect is treated as any of the above supported `[noun]`s.
 	
 	// NPCs:  
-	 * "rubi"  
-	 * "arian"  
-	Rubi/Arian supported aspects:  
+	 * `rubi`  and  `arian`  
+	supported aspects:
 	
-		* "man"  
-		* "ey"  
-		* "em"  
-		* "eir"  
-		* "eirs"  
-		* "emself"  
+		 * `man`
+		 * `ey`
+		 * `em`
+		 * `eir`
+		 * `eirs`
+		 * `emself`
 
-	Arian aspects:  
+	 * `Arian`
 
-		* "chest"  
-		* "chestAdj"  
+		 * `chest`
+		 * `chestAdj`
 
-	Rubi aspects:  
-
-		* "cock"  
-		* "breasts"  
+	 * `Rubi`  
+		 * `cock`
+		 * `breasts`
 	
 	// PC Attributes:  
-	 * "cock"  
-	"cock" supported aspects:  
+	 * `cock`  
+	supported aspects:  
 
-		 * "all"		  
-		 * "each"		  
-		 * "one"		  
-		 * "largest"  
-		 * "biggest"  
-		 * "smallest"  
-		 * "longest"  
-		 * "shortest"  
+		 * `all`		  
+		 * `each`		  
+		 * `one`		  
+		 * `largest`  
+		 * `biggest`  
+		 * `smallest`  
+		 * `longest`  
+		 * `shortest`  
 
-	 * "cockhead"  
-	"cockhead" supported aspects:  
+	 * `cockhead`  
+	supported aspects:  
 
-		 * "biggest"  
-		 * "largest"  
-		 * "smallest"  
-		 * "longest"  
-		 * "shortest"  
+		 * `biggest`  
+		 * `largest`  
+		 * `smallest`  
+		 * `longest`  
+		 * `shortest`  
 
 
 > Gender Pronoun Weirdness:  
