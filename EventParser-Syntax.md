@@ -71,9 +71,9 @@ Conditional supported syntax and nouns to be written.
 
 	`[object aspect]`  
 
-		* gets the description of aspect "aspect" of object/NPC/PC "object"  
-		* Eventually, I want this to be able to use introspection to access class attributes directly  
-		* Maybe even manipulate them, though I haven't thought that out much at the moment.  
+	Gets the description of aspect "aspect" of object/NPC/PC "object"    
+	Eventually, I want this to be able to use introspection to access class attributes directly.    
+	Potentially even manipulate them, though I haven't thought that out much at the moment.  
 
 	Currently supported `object`s:
 
