@@ -3,8 +3,9 @@ The text-parser supports a fairly distinct syntax. This document is intended to 
 General Text:
 ---
 
-If you want normal, printed brackets (`[``]`), you must escape the brackets first (`\[``\]`). Unfortunately, because actionscript is annoying, you need to escape the backslashes *as well*.  
-Therefore, to use a literal bracket in text, you must write ` \\\[ ` or ` \\\] `.
+If you want normal, printed brackets (`[``]`), you must escape the brackets first. Unfortunately, because actionscript is annoying, you need to escape the backslashes *as well*.  
+
+Therefore, to use a literal bracket in text, you must write ` \\\] ` or ` \\\[ `.
 
 Any `[``]` immediately preceeded by a backslash will then be ignored by the parser.
 
