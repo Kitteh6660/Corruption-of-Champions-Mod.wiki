@@ -1,5 +1,10 @@
 The text-parser supports a fairly distinct syntax. This document is intended to reflect the current state of the parser supported language.
 
+General Text:
+---
+
+Text is passed through a [markdown compatible](http://daringfireball.net/projects/markdown/basics) text-parser ([Showdown](https://gist.github.com/cstrahan/648771)) before being displayed.
+
 Parser Syntax:
 ----
 
