@@ -10,7 +10,7 @@ Therefore, to use a literal bracket in text, you must write ` \\\] ` or ` \\\[ `
 Any `[``]` immediately preceeded by a backslash will then be ignored by the parser.
 
 ~~Text is passed through a [markdown compatible](http://daringfireball.net/projects/markdown/basics) text-parser ([Showdown](https://gist.github.com/cstrahan/648771)) before being displayed.~~   
-(Hopefully in the future, would require considerable text reformatting.).
+(Hopefully in the future, would require considerable text reformatting to introduce into the current codebase).
 
 
 Parser Syntax:
