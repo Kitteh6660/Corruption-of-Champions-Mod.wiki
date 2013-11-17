@@ -3,7 +3,14 @@ The text-parser supports a fairly distinct syntax. This document is intended to 
 General Text:
 ---
 
-Text is passed through a [markdown compatible](http://daringfireball.net/projects/markdown/basics) text-parser ([Showdown](https://gist.github.com/cstrahan/648771)) before being displayed.
+If you want normal, printed brackets (`[``]`), you must escape the brackets first (`\[``\]`). Unfortunately, because actionscript is annoying, you need to escape the backslashes *as well*.  
+Therefore, to use a literal bracket in text, you must write ` \\\[ ` or ` \\\] `.
+
+Any `[``]` immediately preceeded by a backslash will then be ignored by the parser.
+
+~~Text is passed through a [markdown compatible](http://daringfireball.net/projects/markdown/basics) text-parser ([Showdown](https://gist.github.com/cstrahan/648771)) before being displayed.~~   
+(Hopefully in the future, would require considerable text reformatting.).
+
 
 Parser Syntax:
 ----
