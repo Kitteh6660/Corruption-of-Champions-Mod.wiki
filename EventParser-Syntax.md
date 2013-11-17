@@ -59,7 +59,7 @@ Conditional supported syntax and nouns to be written.
 	 * `nipples`
 	 * `tongue`
 	 * `evade`
-	 * `misdirection"
+	 * `misdirection`
 	 * `agility`
 	 * `master`
 	 * `master`
