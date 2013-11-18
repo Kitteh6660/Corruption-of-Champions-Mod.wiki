@@ -36,6 +36,13 @@
 
 * Writing in images. Always more images.
 
+###Amygdaloidnucleus/Amygdala:
+
+* Test current break-out-ui build to make sure things haven't broken too much.
+
+* Merge branch into master once everyone (Fenoxo) is satisfied with build process.
+> (Note: Currently buildable with Flash CS/CC, Flash Builder, and FlashDevelop.)
+
 ----
 
 Add your own:
