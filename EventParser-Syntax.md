@@ -76,6 +76,7 @@ Conditional supported syntax and nouns to be written.
 	 * `onecock`
 	 * `cockhead`
 	 * `vagorass`
+	 * `hairorfur`: Returns "hair" if the PC does not have fur, "fur" if the PC *does* have fur.
 
 
 
