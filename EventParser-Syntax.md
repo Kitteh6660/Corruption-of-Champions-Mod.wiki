@@ -106,12 +106,12 @@ Conditional supported syntax and nouns to be written.
 		 * `eirs`
 		 * `emself`
 
-	 * `Arian`
+	 * `Arian` specific
 
 		 * `chest`
 		 * `chestAdj`
 
-	 * `Rubi`  
+	 * `Rubi`   specific
 		 * `cock`
 		 * `breasts`
 	
