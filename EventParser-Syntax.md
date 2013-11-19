@@ -127,6 +127,7 @@ Conditional supported syntax and nouns to be written.
 		 * `smallest`  
 		 * `longest`  
 		 * `shortest`  
+		 * numeric Indices  
 
 	 * `cockhead`  
 	supported aspects:  
@@ -136,6 +137,7 @@ Conditional supported syntax and nouns to be written.
 		 * `smallest`  
 		 * `longest`  
 		 * `shortest`  
+		 * numeric Indices  
 
 
 > Gender Pronoun Weirdness:  
