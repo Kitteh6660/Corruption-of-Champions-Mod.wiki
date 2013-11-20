@@ -3,7 +3,7 @@ _Currently, this applies only to the branch 'break-out-ui'._
 _If you just want to compile the game, go to the bottom section, **Building CoC**_
 
 # Overview
-The UI, what we leet coderzers like to refer to as _The View_, is stored in a separate FLA from CoC proper.  While this may seem odd for such an unassuming game as CoC, having the UI code and assets separate means that anyone can contribute directly, theoretically, and that only people who want to push buttons around or change the color of the arrows have to pay Adobe for the privilege to do so.
+The UI, what we leet coderzers like to refer to as _The View_, is stored in a separate FLA from CoC proper.  While this may seem overwrought for such an unassuming game as CoC, having the UI code and assets separate from the main game code means that, theoretically, anyone can contribute directly and that only people who want to push buttons around or change the color of the arrows have to pay Adobe for the privilege to do so.
 
 ## Files
 All of the UI code and assets are contained in the _lib_ folder.  Inside that lib folder are a _bin_ folder, a _fla_ folder, and a _src_ folder.
@@ -14,15 +14,13 @@ All of the UI code and assets are contained in the _lib_ folder.  Inside that li
 Currently, there is only one FLA: MainView.fla.
 
 # Editing the UI
-
 As of writing, MainView.fla is almost just a resave of the original CoC.fla.  Almost.  There is one key difference: All of the stuff that used to be just on the stage is now inside of a movieclip which is on the stage.  Inside that movieclip is all of the buttons and textfields you've come to know and ... acknowledge the existence of.
 
-Once you've finished editing MainView, probably to nudge the text fields around, you tell Flash to publish, and Flash will build a new SWC.  To then see the changes in CoC proper, you rebuild CoC using the instructions in the section **Building CoC**.  Be sure to commit your changes to both the FLA _and_ the SWC to Git, naturally with a message stating what you did.
+Once you've finished editing MainView, probably to nudge the text fields around, you tell Flash to publish, and Flash will build a new SWC.  _Do not use Ctrl-Enter/Cmd-Enter.  Instead, in the menus, go to `File > Publish`._  Be sure to commit your changes to both the FLA _and_ the SWC to Git, naturally with a message stating what you did.  To then see the changes in CoC proper, you rebuild CoC using the instructions in the section **Building CoC**.  The CoC FLA itself won't have any changes made to it, though.
 
 # Building CoC
-
 * **Building in Flash CC/CS** - Open CoC.fla, hit Publish.
 * **Building in Flash Builder** - Open the project, which here is the repo dir, and tell it to Build.
 * **Building in FlashDevelop** - Same as Flash Builder.
 
-CoC can still be compiled in pretty much the same way.  The only difference is that CoC.fla is empty, and instead points to ./lib/bin as a Library Folder, and it pulls in the UI in the form of MainView from the MainView.swc file.  However, if you prefer, you can also use Flash Builder.  Or if you're poor, or just don't like Eclipse, you can use FlashDevelop.  (Unless you're on a Mac, then you're just SOL.)  Project files for both of those IDEs exist and work.
+CoC can still be compiled in pretty much the same way.  The only difference is that CoC.fla is empty, and instead points to ./lib/bin as a Library Folder, and it pulls in the UI in the form of MainView from the MainView.swc file.  However, if you prefer a pure AS approach, you can use Flash Builder.  Or if you're poor, or just don't like Eclipse, you can use FlashDevelop.  (Unless you're on a Mac, then you're just SOL.)  Project files for both of those IDEs exist and work.
