@@ -38,10 +38,9 @@
 
 ###Amygdaloidnucleus/Amygdala:
 
-* Test current break-out-ui build to make sure things haven't broken too much.
+* Clean up MainView stuff a bit, like making buttons into actual buttons.
 
-* Merge branch into master once everyone (Fenoxo) is satisfied with build process.
-> (Note: Currently buildable with Flash CS/CC, Flash Builder, and FlashDevelop.)
+* Refactor out MainView's dependencies on legacy code.
 
 ----
 
