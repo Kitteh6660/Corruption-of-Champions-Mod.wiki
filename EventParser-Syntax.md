@@ -159,7 +159,7 @@ Feminine  | she laughs | I hugged her | her heart warmed     | that is hers     
 	`[object Aspect]`  will return an Upper Case word.  
 
 
-Planned, but not implemented yet:
+In Alpha release status:
 ----
 
 ### Event implementation within the parser ###
