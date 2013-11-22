@@ -11,7 +11,7 @@ Any `[``]` immediately preceeded by a backslash will then be ignored by the pars
 
 ~~Text is passed through a [markdown compatible](http://daringfireball.net/projects/markdown/basics) text-parser ([Showdown](https://gist.github.com/cstrahan/648771)) before being displayed.~~   
 ~~(Hopefully in the future, would require considerable text reformatting to introduce into the current codebase).~~  
-Ok, all text that uses the scene-event-parser is parsed with markdown now.
+Ok, all text that uses the scene-event-parser is parsed with a [markdown compatible](http://daringfireball.net/projects/markdown/basics) text-parser ([Showdown](https://github.com/herp-a-derp/Showdown.as)) now.
 
 
 Parser Syntax:
