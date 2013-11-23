@@ -17,10 +17,18 @@ Note that the `{scene content}` can contain new-lines and most traditional forma
 
 The screens of a scene are interlinked through `buttons`. A button is specified using the following syntax: `[button {screen or function name} | {text on button} ]`. At this time, there is no ability to control button placement, and buttons are added to the game window in the order they are specified (this will like be changed in the near future).  
 
-~~Note that since buttons are part of the parsed scene contents, they can be made conditional using the parser's `if` statements with little trouble:~~ Not working yet.
+~~Note that since buttons are part of the parsed scene contents, they can be made conditional using the parser's `if` statements with little trouble:
+`[if (hasCock = true) [button page_2 | HasCockBtn]]` or `[if (hasVagina = true) [button page_2 | HasVagBtn]]`~~ Not working yet.
 
 
+At the moment, the special screen name `exit` causes the scene-parser to exit, though the scene which you reach after `exit` is called remains to be properly determined.
 
+Also, the parser can jump to arbitrary functions in the existing CoC codebase simply by specifying the function name as the `{name}` attribute.   
+Note that if you have a scene named `{scene_name}`, and there is a CoC function *also* called `{scene_name}`, the parser will jump to the **scene**, rather then the function.
+
+
+Demo Scene
+---
 
 ```
 [screen startup | 
