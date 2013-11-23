@@ -7,6 +7,8 @@ Check out the IRC channel on irc.rizon.net, #CoC-dev for fast (maybe) help and f
 ## Parser Syntax:
 [[EventParser-Syntax]]
 
+[[Scene Parser Syntax]]
+
 ## Roadmap for planned changes
 [[Planning Roadmap]]
 
