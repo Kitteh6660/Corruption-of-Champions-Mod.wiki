@@ -61,6 +61,9 @@ hard line-break
 [button exit | Leave Early ]
 
 ]
+```
+![Derp](https://raw.github.com/herp-a-derp/Corruption-of-Champions/master/assets/Parser%20Demo%20-%20Page%201.png)
+```
 
 [screen page_2 | 
 
@@ -83,6 +86,11 @@ eum fugiat quo voluptas nulla pariatur?
 
 [button last_page | Last Page]
 ]
+
+```
+![Derp](https://raw.github.com/herp-a-derp/Corruption-of-Champions/master/assets/Parser%20Demo%20-%20Page%202.png)
+```
+
 [screen last_page | 
 
 This is the last page
@@ -106,3 +114,5 @@ consequatur aut perferendis doloribus asperiores repellat.
 ]
 
 ```
+
+![Derp](https://raw.github.com/herp-a-derp/Corruption-of-Champions/master/assets/Parser%20Demo%20-%20Page%203.png)
