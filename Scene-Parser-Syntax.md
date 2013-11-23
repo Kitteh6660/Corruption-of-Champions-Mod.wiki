@@ -15,6 +15,9 @@ Note that the `{scene content}` can contain new-lines and most traditional forma
 ]
 ```
 
+The screens of a scene are interlinked through `buttons`. A button is specified using the following syntax: `[button {screen or function name} | {text on button} ]`. At this time, there is no ability to control button placement, and buttons are added to the game window in the order they are specified (this will like be changed in the near future).  
+
+~~Note that since buttons are part of the parsed scene contents, they can be made conditional using the parser's `if` statements with little trouble:~~ Not working yet.
 
 
 
