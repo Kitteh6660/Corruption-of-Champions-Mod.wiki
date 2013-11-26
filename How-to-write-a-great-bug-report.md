@@ -1,5 +1,7 @@
 How to submit a great bug report, in three images:
 
+A good example for an excellent report is https://github.com/herp-a-derp/Corruption-of-Champions/issues/32
+
 If the issue seems to be specific to a certain save, export a save to a file, and e-mail it to one of the developers (you can't attach files to a GitHub bug report for some bizarre reason).
 ![image 1](https://raw.github.com/herp-a-derp/Corruption-of-Champions/master/assets/HowToBugreport1.png)
 
