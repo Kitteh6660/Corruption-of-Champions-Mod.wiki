@@ -10,13 +10,9 @@
 * ????
 
 ###Gedan:
-* Alternative to Low Standards mode: List potential requirements that have been failed? Toggle?
-
-   >  (Note by fake-name: Seems more like an additional option, rather then an alternative.)
-
-* Run some codecoverage tools to see if I can find a way to detect dead/isolated code that's never called/unreachable.  
-
-   >  (Note by fake-name: Those exist for AS? Do want!)
+* Side-by-Side builds of CoC to Flash Player and Adobe Air.
+* Packaging of Air builds into .apk and .ipa formats
+* Tweaking Air variant to play nicer with mobile devices.
 
 ###Yoffy/Hoffledop:
 
