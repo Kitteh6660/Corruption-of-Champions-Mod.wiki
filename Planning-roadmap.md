@@ -25,8 +25,8 @@
 ###Amygdaloidnucleus/Amygdala:
 
 * Clean up MainView stuff a bit, like making buttons into actual buttons.
-
-* Refactor out MainView's dependencies on legacy code.
+* Make the StatusBars into a movieclip.  (Like it TiTS, actually.)
+* Inline buttons in MainText?
 
 ----
 
