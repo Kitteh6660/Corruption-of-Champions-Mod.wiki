@@ -25,8 +25,9 @@
 ###Amygdaloidnucleus/Amygdala:
 
 * Clean up MainView stuff a bit, like making buttons into actual buttons.
-* Make the StatusBars into a movieclip.  (Like it TiTS, actually.)
-* Inline buttons in MainText?
+* Make the StatusBars in a movieclip Class rather than the loose assets they are now.  (Like in TiTS, actually.)
+* Make buttons resizable through the magic of 9-slice grids.
+* Support for inline buttons in MainText?
 
 ----
 
