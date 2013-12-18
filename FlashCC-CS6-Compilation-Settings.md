@@ -5,7 +5,7 @@ We've added a number of conditional compilation flags that the Flex compiler now
 3. Press the cog icon next to "Profile: Default" and Duplicate the default profile. Call the new profile "Debug"
 4. With "Debug" selected in the "Profile:" drop down, hit the spanner icon to the right of "Script: Actionscript 3.0"
 5. Flip to the "Config constants" tab
-6. Hid the "+" button
+6. Hit the "+" button
 7. Add "CONFIG::debug" and "CONFIG::release"
 8. Set the value of "CONFIG::debug" to true and "CONFIG::release" to false. Double-click to the right of the name part of the box.
 9. Repeat 3 but for a profile named "Release".
