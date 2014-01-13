@@ -19,6 +19,18 @@ The list of supported image names are listed [[here.|Currently-Added-Image-IDs]]
 The list of all the flags currently in the game are listed [[here.|List-of-Flags-and-Descriptions]]
 
 ## FAQ
+
+### I want to play the *absolutely latest* version of CoC
+
+You can do that! We have the technology!
+
+The latest builds are available at https://github.com/herp-a-derp/CoC-Alpha
+Note that there are two `CoC-{numbers}-ALPHA-{more numbers}` files. One is a `.apk` file, which is a version of the game for android devices. The other is a plain `.swf`, which is for browsers, desktop, etc... You will *almost* certainly want the `.swf` version.
+
+Unfortunately, because github is lame, the filenames are truncated, so you need to mouse-over the links to determine which is which.
+
+Once you've found the `swf` link, click it, and then hit "view raw" on the next page to download the game.
+
 ### I found a bug. How do I submit a proper bug-report?
 
 See [how to write a great bug-report.](https://github.com/herp-a-derp/Corruption-of-Champions/wiki/How-to-write-a-great-bug-report)
