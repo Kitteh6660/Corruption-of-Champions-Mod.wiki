@@ -24,7 +24,7 @@ The list of all the flags currently in the game are listed [[here.|List-of-Flags
 
 You can do that! We have the technology!
 
-The latest builds are available at https://github.com/herp-a-derp/CoC-Alpha
+The latest builds are available at https://github.com/herp-a-derp/CoC-Alpha  
 Note that there are two `CoC-{numbers}-ALPHA-{more numbers}` files. One is a `.apk` file, which is a version of the game for android devices. The other is a plain `.swf`, which is for browsers, desktop, etc... You will *almost* certainly want the `.swf` version.
 
 Unfortunately, because github is lame, the filenames are truncated, so you need to mouse-over the links to determine which is which.
