@@ -2,7 +2,6 @@
 * Refactor out `doEvent.as` entirely
 * Convert PC attributes to a proper, structured mechanism, so saving doesn't have to touch every element.
 
-
 ###Fenoxo's List:
 * Code Uma, Loppe's mom.
 * Code Izmael.
@@ -13,6 +12,13 @@
 * Side-by-Side builds of CoC to Flash Player and Adobe Air.
 * Packaging of Air builds into .apk and .ipa formats
 * Tweaking Air variant to play nicer with mobile devices.
+
+###Aimozg:
+* <s>Refactor Monsters</s> - done
+* Refactor Items - 90% done
+* Refactor Perks
+* Refactor Status Affects
+* I think that game lacks mining and crafting...
 
 ###Yoffy/Hoffledop:
 
