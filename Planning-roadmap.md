@@ -15,9 +15,12 @@
 
 ###Aimozg:
 * <s>Refactor Monsters</s> - done
-* Refactor Items - 90% done
+* <s>Refactor Items</s> - done
 * Refactor Perks
 * Refactor Status Affects
+* Try to make own de/serializer, waste lot of time and effort, abandon the idea
+* Maybe make hunting for specific monsters less annoying by making "hunter" skill
+* Couple of perk ideas
 * I think that game lacks mining and crafting...
 
 ###Yoffy/Hoffledop:
