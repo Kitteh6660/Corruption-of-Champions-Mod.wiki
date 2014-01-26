@@ -16,7 +16,7 @@
 ###Aimozg:
 * <s>Refactor Monsters</s> - done
 * <s>Refactor Items</s> - done
-* Refactor Perks
+* **Refactor Perks** - in progress
 * Refactor Status Affects
 * Try to make own de/serializer, waste lot of time and effort, abandon the idea
 * Maybe make hunting for specific monsters less annoying by making "hunter" skill
