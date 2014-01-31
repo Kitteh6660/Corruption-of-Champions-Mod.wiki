@@ -17,10 +17,10 @@
 * <s>Refactor Monsters</s> - done
 * <s>Refactor Items</s> - done
 * <s>Refactor Perks</s> - done
-* Refactor Status Affects
+* **Refactor Status Affects** - in progress
 * Try to make own de/serializer, waste lot of time and effort, abandon the idea
 * Maybe make hunting for specific monsters less annoying by making "hunter" skill
-* Refactor Perks & Status Affects... Again!
+* Refactor Perks & Status Affects... Again! with the whole combat system
 * Couple of perk ideas
 * I think that game lacks mining and crafting...
 
