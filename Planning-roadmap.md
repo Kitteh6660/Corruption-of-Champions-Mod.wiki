@@ -18,7 +18,7 @@
 * <s>Refactor Items</s> - done
 * <s>Refactor Perks</s> - done
 * <s>Refactor Status Affects</s> - done
-* **Move included files to their own classes** - in progress
+* Move included files to their own classes
 * Try to make own de/serializer, waste lot of time and effort, abandon the idea
 * Maybe make hunting for specific monsters less annoying by making "hunter" skill
 * Refactor Perks & Status Affects... Again! with the whole combat system
