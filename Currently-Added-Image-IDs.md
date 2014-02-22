@@ -15,9 +15,9 @@ Short descriptions are included where the name isn't descriptive enough to give 
 
 Multiple images can be provided for the same scene, and the game will display one at random.
 
-It works by iterating over sequential images, so for example: `monster-ceraph.png` should be renamed `monster-ceraph_1.png`, `monster-ceraph_2.png`, `monster-ceraph_3.png` ... `monster-ceraph_99.png`, etc... (basically, add `_{num}` before the extension.)
+The mechanism for providing multiple images for the same scene works as follows: the image discovery mechanism iterates over sequential images, so for example: `monster-ceraph.png` should be renamed `monster-ceraph_1.png`, `monster-ceraph_2.png`, `monster-ceraph_3.png` ... `monster-ceraph_99.png`, etc... (basically, add `_{num}` before the extension.)
 
-The images **must** also be sequential, the system only looks for img 3 if img 2 exists, so if you have gaps, it will stop autodiscovery.
+The images **must** also be sequential *and* start at #1, the system only looks for img 3 if img 2 exists, so if you have gaps, it will stop autodiscovery.
 
 Lastly, even if you have `monster-ceraph_1.png`, `monster-ceraph.png` will still be loaded, so if you just copy the image, you may get multiple instances of the same item.
 
