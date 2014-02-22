@@ -11,6 +11,21 @@ Where the form is just monster-(name), that is the picture used when engaging in
 
 Short descriptions are included where the name isn't descriptive enough to give context.
 
+---
+
+Multiple images can be provided for the same scene, and the game will display one at random.
+
+It works by iterating over sequential images, so for example: `monster-ceraph.png` should be renamed `monster-ceraph_1.png`, `monster-ceraph_2.png`, `monster-ceraph_3.png` ... `monster-ceraph_99.png`, etc... (basically, add `_{num}` before the extension.)
+
+The images **must** also be sequential, the system only looks for img 3 if img 2 exists, so if you have gaps, it will stop autodiscovery.
+
+Lastly, even if you have `monster-ceraph_1.png`, `monster-ceraph.png` will still be loaded, so if you just copy the image, you may get multiple instances of the same item.
+
+Images in a set for a scene can have different extensions, provided the actual file-name properly matches the sequence topology as described above.
+
+Relevant commits: dd3489b, e61d9d2.
+
+
 ###Akbal
 * akbal-deepwoods-naga-sumbitanal
 * akbal-deepwoods-taur-sumbitanal
