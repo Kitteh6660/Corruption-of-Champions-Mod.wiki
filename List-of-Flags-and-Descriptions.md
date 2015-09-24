@@ -1018,3 +1018,12 @@ Index	Value
 * 1017 -- 	TIMES_ENCOUNTERED_FROG
 * 1018 -- 	FERAS_GLADE_EXPLORED_YEAR
 * 1019 -- 	FERAS_TRAP_SPRUNG_YEAR
+* 1020 -- 	TIMES_VALERIA_GOO_THREESOMED
+* 1021 -- 	MORE_TURKEY
+* ...
+* 1065 -- 	KATHERINE_MET_SCYLLA - Whether Katherine was met via Scylla.
+* ...
+* 2996 -- 	ITS_EVERY_DAY - all special calender events occur every day!
+* 2997 -- 	LOW_STANDARDS_FOR_ALL
+* 2998 -- 	HYPER_HAPPY
+* 2999 -- 	UNKNOWN_FLAG_NUMBER_02999 - Jojo Debug Flag?
